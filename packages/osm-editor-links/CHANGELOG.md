@@ -1,5 +1,11 @@
 # @osm-editor-kit/osm-editor-links
 
+## 1.1.0
+
+### Minor Changes
+
+- eb3fe2a: - `changesetLinks` lists OSMCha2 right after OSMCha for changesets on openstreetmap.org; `osmcha2ChangesetUrl` builds its link.
+
 ## 1.0.1
 
 ### Patch Changes
