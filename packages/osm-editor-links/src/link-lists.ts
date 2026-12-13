@@ -16,7 +16,7 @@ import {
 } from './hosts'
 import { osmChangesetUrl, osmObjectHistoryUrl, osmOrgUrl } from './osm-object'
 import { type OsmObjectType, toShortOsmType } from './osm-type'
-import { osmchaChangesetUrl, osmchaFiltersUrl } from './osmcha'
+import { osmcha2ChangesetUrl, osmchaChangesetUrl, osmchaFiltersUrl } from './osmcha'
 
 /** One link of a list. `id` is stable: apps use it for their own translated label. */
 export type OsmLink = {
@@ -123,6 +123,7 @@ export function changesetLinks({ id, server }: ChangesetLinksOptions): OsmLink[]
   if (production) {
     links.push(
       link('osmcha', 'OSMCha', osmchaChangesetUrl(id)),
+      link('osmcha2', 'OSMCha2', osmcha2ChangesetUrl(id)),
       link('achavi', 'achavi', `${achaviBase}/?changeset=${id}&relations=true`),
       link('resultmaps', 'ResultMaps', `${resultMapsBase}/osm-change-viz?c=${id}`),
       link('osm-revert', 'osm-revert', `${osmRevertBase}/?changesets=${id}`),

@@ -92,6 +92,7 @@ describe('changesetLinks', () => {
     expect(ids(links)).toEqual([
       'osm-changeset',
       'osmcha',
+      'osmcha2',
       'achavi',
       'resultmaps',
       'osm-revert',
@@ -100,6 +101,7 @@ describe('changesetLinks', () => {
     ])
     expect(urlOf(links, 'osm-changeset')).toBe('https://www.openstreetmap.org/changeset/42')
     expect(urlOf(links, 'osmcha')).toBe('https://osmcha.org/changesets/42')
+    expect(urlOf(links, 'osmcha2')).toBe('https://tordans.github.io/osmcha2/changesets/42')
     expect(urlOf(links, 'achavi')).toBe(
       'https://overpass-api.de/achavi/?changeset=42&relations=true',
     )

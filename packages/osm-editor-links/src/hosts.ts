@@ -7,6 +7,8 @@ export const osmProdApiUrl = 'https://api.openstreetmap.org'
 export const osmDevUrl = 'https://master.apis.dev.openstreetmap.org'
 
 export const osmchaBase = 'https://osmcha.org'
+/** OSMCha2, a rewrite of OSMCha's frontend */
+export const osmcha2Base = 'https://tordans.github.io/osmcha2'
 export const tildaGeoBase = 'https://tilda-geo.de'
 export const osmDeepHistoryBase = 'https://osmlab.github.io/osm-deep-history'
 

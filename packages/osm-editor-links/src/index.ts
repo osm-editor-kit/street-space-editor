@@ -18,6 +18,7 @@ export { mapillaryRecentPanosUrl, mapillaryUrl, type MapillaryUrlOptions } from 
 export { osmChangesetUrl, osmObjectHistoryUrl, osmOrgUrl, type OsmTypeId } from './osm-object'
 export { toLongOsmType, toShortOsmType, type OsmObjectType, type OsmShortType } from './osm-type'
 export {
+  osmcha2ChangesetUrl,
   osmchaChangesetUrl,
   osmchaFiltersUrl,
   type OsmchaFiltersInput,

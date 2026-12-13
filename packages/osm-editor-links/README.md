@@ -28,7 +28,7 @@ elementLinks({ type: 'way', id: 123, loc: { lat: 52.5, lng: 13.4 } })
 // osm-history, osm, deep-history, pewu, id, rapid, josm, level0,
 // mapillary, panoramax, tilda (tilda only with countries ['de'])
 
-changesetLinks({ id: 42 }) // osm-changeset, osmcha, achavi, resultmaps, osm-revert, josm, level0
+changesetLinks({ id: 42 }) // osm-changeset, osmcha, osmcha2, achavi, resultmaps, osm-revert, josm, level0
 userLinks({ name: 'Anna Müller' }) // osm-user, hdyc, osmcha-user, missingmaps
 ```
 
@@ -66,6 +66,7 @@ import {
   idEditorUrl,
   getUrl,
   mapillaryUrl,
+  osmcha2ChangesetUrl,
   osmchaChangesetUrl,
   tildaInspectorUrl,
 } from '@osm-editor-kit/osm-editor-links'

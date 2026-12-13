@@ -1,8 +1,13 @@
-import { osmchaBase } from './hosts'
+import { osmcha2Base, osmchaBase } from './hosts'
 
 /** Single OSMCha changeset page. */
 export function osmchaChangesetUrl(changesetId: number | string): string {
   return `${osmchaBase}/changesets/${changesetId}`
+}
+
+/** Single changeset page on OSMCha2, the rewrite of OSMCha's frontend. */
+export function osmcha2ChangesetUrl(changesetId: number | string): string {
+  return `${osmcha2Base}/changesets/${changesetId}`
 }
 
 export type OsmchaFilterValue = {
